@@ -1,0 +1,572 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --primary: #cc4fe6;
+    --secondary: #fcd8ff;
+    --text: #2b2b2b;
+    --bg: #ffffff;
+    --light-gray: #f5f5f5;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --radius: 1rem;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* ---------------- Navbar ---------------- */
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+
+.logo {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    color: purple;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--bg);
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4%;
+    z-index: 1000;
+}
+
+.logo {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    color: purple;
+    padding-top: 0;
+    font-size: 1.5rem;
+    /* Adjust this based on your design */
+    font-weight: bold;
+    /* Optional: Adjust based on your preference */
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    /* Adjust spacing between navbar items */
+}
+
+.navbar a {
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: var(--text);
+    margin: 0 1rem;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: var(--primary);
+}
+
+.user-logo {
+    border-radius: 50%;
+    border: 2px solid var(--primary);
+}
+
+
+/* ---------------- Home Section ---------------- */
+.home {
+    background: linear-gradient(to right, #f1a1f4, #fff);
+    padding: 9rem 4% 4rem;
+    text-align: center;
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.home-content h3 {
+    font-size: 3rem;
+    colors: var(--primary);
+}
+
+.home-content .desc {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.home-content p {
+    max-width: 600px;
+    margin: 1rem auto;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.7rem 2rem;
+    background: var(--primary);
+    color: white;
+    border-radius: var(--radius);
+    margin-top: 1rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff5722;
+}
+
+/* ---------------- Icons Section ---------------- */
+.icons-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 3rem 4%;
+    background-color: var(--light-gray);
+    border-radius: var(--radius);
+    margin: 2rem auto;
+    max-width: 1100px;
+}
+
+.icons {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    margin: 1rem;
+    width: 220px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.icons:hover {
+    transform: translateY(-8px);
+}
+
+.icons i {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+/* ---------------- Review Section ---------------- */
+.review {
+    padding: 4rem 4%;
+    background: #fff9f5;
+}
+
+.review .heading {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--text);
+    margin-bottom: 2rem;
+}
+
+.review .heading span {
+    color: var(--primary);
+}
+
+.box-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.box {
+    background: white;
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    max-width: 300px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+}
+
+.box h3 {
+    font-size: 1.4rem;
+    color: var(--primary);
+}
+
+.box .job {
+    font-size: 0.9rem;
+    color: gray;
+    margin-bottom: 0.5rem;
+}
+
+.stars {
+    color: #ffa500;
+    margin-bottom: 0.5rem;
+}
+
+.box .text {
+    font-size: 0.95rem;
+    color: var(--text);
+    line-height: 1.5;
+}
+
+/* ---------------- Footer ---------------- */
+.footer {
+    background: var(--primary);
+    color: white;
+    padding: 2rem 4%;
+    text-align: center;
+}
+
+.footer-content .logo {
+    height: 50px;
+    margin-bottom: 1rem;
+}
+
+.footer-content h3 span {
+    color: white;
+}
+
+.socials {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+
+.socials li a {
+    color: white;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.socials li a:hover {
+    color: #222;
+    background: white;
+    border-radius: 50%;
+    padding: 0.5rem;
+}
+
+.footer-bottom {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+.footer-bottom a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* ---------------- Profile Initials ---------------- */
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--primary);
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+/* Services Section */
+.services {
+    padding: 40px 20px;
+    text-align: center;
+    background: #f8f9fa;
+}
+
+.services .heading {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.services .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.services .box {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    width: 220px;
+    height: 220px;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.services .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.services .box i {
+    font-size: 2rem;
+    color: #dfa39d;
+}
+
+.services .box h3 {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #222;
+}
+
+.services .box p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.services .box .btn {
+    margin-top: 10px;
+    background: #e85c50;
+    color: #fff;
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.services .box .btn:hover {
+    background: #e56f64;
+}
+
+/* Contact Section */
+.contact {
+    padding: 40px 20px;
+    text-align: center;
+    background: #f8f9fa;
+}
+
+.contact .heading {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.contact .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.contact .box {
+    background: #ffffff;
+    width: 220px;
+    height: 220px;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact .box i {
+    font-size: 2rem;
+    color: #ff6f61;
+}
+
+.contact .box h3 {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #222;
+}
+
+.contact .box p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.contact .box .btn {
+    margin-top: 10px;
+    background: #ff6f61;
+    color: #fff;
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.contact .box .btn:hover {
+    background: #e85c50;
+}
+
+/* Form Section */
+.contact-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40vh;
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.contact-form-container h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #333;
+}
+
+.contact-form-container form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+.contact-form-container form label {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.contact-form-container form input,
+.contact-form-container form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.contact-form-container form input[type="text"],
+.contact-form-container form input[type="email"] {
+    height: 40px;
+}
+
+.contact-form-container form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-form-container form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #ff6f61;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form-container form input[type="submit"]:hover {
+    background: #e85c50;
+}
+
+/* Service Info Section */
+.service-info {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background: #f8f9fa;
+}
+
+.service-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 800px;
+}
+
+.service-content .img {
+    flex: 1;
+}
+
+.service-content .img img {
+    max-width: 100%;
+    height: auto;
+}
+
+.service-content .content {
+    flex: 1;
+}
+
+.service-content .content h3 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.service-content .content p {
+    color: #666;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        background: var(--bg);
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 200px;
+        display: none;
+        box-shadow: var(--shadow);
+        padding: 1rem;
+    }
+
+    .navbar a {
+        margin: 1rem 0;
+    }
+
+    #menu-btn {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    .service-content {
+        flex-direction: column;
+    }
+}
